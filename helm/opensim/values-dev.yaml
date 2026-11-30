@@ -5,7 +5,7 @@ worker:
 image:
   repository: ghcr.io/alexohneander/opensim
   pullPolicy: Always
-  tag: sha-6d7ee2b1c20900ca180a1e3c7f6580228294b23c
+  tag: sha-4dea7064a38df2d68e86a196dfc13b63633d0495
 
 imagePullSecrets: []
 nameOverride: ""
